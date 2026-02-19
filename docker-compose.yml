@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: annuaire-hebergements
+    ports:
+      - "8002:80"
+    volumes:
+      - .:/var/www/html:rw
+    restart: unless-stopped
